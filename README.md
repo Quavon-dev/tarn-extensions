@@ -104,7 +104,7 @@ After every signing run, the **Sign catalog** workflow builds the site from the 
 signed and deploys it to GitHub Pages. `site/store.py` (Python 3, standard library only) checks the
 store fields and writes plain HTML, the stylesheet and a small search script; `/index.json` and
 `/index.sig` are the signed files, byte for byte, and `/search.json` lists id, name, description,
-author and category. The pages load nothing from other sites: the Geist and Funnel Display fonts
+author and category. The pages load nothing from other sites: the Inter font files
 are served from `site/static/fonts/` under the SIL Open Font License, whose text sits next to them.
 
 GitHub Pages cannot send response headers, so each page sets its Content Security Policy in a
